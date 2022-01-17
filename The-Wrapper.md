@@ -11,6 +11,13 @@ npm i @redcrafter07/eztwitch
 ```
 
 ### Setup
+
+You can also use the command line interface to create an app which is already set up! Just install it and use the create-app command like this:
+```
+eztwitch create-app
+```
+After that enter your app name and press enter. You're done and you can skip this section. It's as easy as that!
+
 After installing, you have to include the package in your main script file:
 ```js
 const ezTwitch = require('@redcrafter07/eztwitch');
