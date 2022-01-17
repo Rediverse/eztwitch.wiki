@@ -56,3 +56,10 @@ eztwitch validate
 ```
 
 Validate your token from the config.
+
+## Create App
+```
+eztwitch create-app
+```
+
+Opens a setup interface for a new EZTwitch app. We recommend saving Client ID, Token and Secret to you config so we can automatically insert it to your file.
