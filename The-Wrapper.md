@@ -12,7 +12,7 @@ npm i @redcrafter07/eztwitch
 
 ### Setup
 
-You can also use the command line interface to create an app which is already set up! Just install it and use the create-app command like this:
+You can also use the [command line interface](https://github.com/Rediverse/eztwitch/wiki/The-CLI) to create an app which is already set up! Just install it and use the create-app command like this:
 ```
 eztwitch create-app
 ```
