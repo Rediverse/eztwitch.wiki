@@ -7,7 +7,7 @@
 First, we have to install the wrapper, of course. To do so, type the following command in your console:
 
 ```
-npm i @redcrafter07/eztwitch
+npm i eztw
 ```
 
 ### Setup
@@ -20,7 +20,7 @@ After that enter your app name and press enter. You're done and you can skip thi
 
 After installing, you have to include the package in your main script file:
 ```js
-const ezTwitch = require('@redcrafter07/eztwitch');
+const ezTwitch = require('eztw');
 const { utils, endpoints } = ezTwitch;
 const client = new ezTwitch.client();
 ```
