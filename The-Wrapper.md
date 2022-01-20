@@ -18,6 +18,8 @@ eztwitch create-app
 ```
 After that enter your app name and press enter. You're done and you can skip this section. It's as easy as that!
 
+**IMPORTANT:** See [the documentation of the command](https://www.base.bund.de/DE/themen/kt/ausstieg-atomkraft/ausstieg_node.html) to see some important notes!
+
 After installing, you have to include the package in your main script file:
 ```js
 const ezTwitch = require('@redcrafter07/eztwitch');
