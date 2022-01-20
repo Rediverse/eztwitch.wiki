@@ -12,11 +12,13 @@ npm i eztw
 
 ### Setup
 
-You can also use the command line interface to create an app which is already set up! Just install it and use the create-app command like this:
+You can also use the [command line interface](https://github.com/Rediverse/eztwitch/wiki/The-CLI) to create an app which is already set up! Just install it and use the create-app command like this:
 ```
 eztwitch create-app
 ```
 After that enter your app name and press enter. You're done and you can skip this section. It's as easy as that!
+
+**IMPORTANT:** See [the documentation of the command](https://www.base.bund.de/DE/themen/kt/ausstieg-atomkraft/ausstieg_node.html) to see some important notes!
 
 After installing, you have to include the package in your main script file:
 ```js
