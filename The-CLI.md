@@ -3,7 +3,9 @@
 ## Installing our CLI
 
 To install, type in this command:
-```npm i @redcrafter07/eztwitch -g```
+```
+npm i @redcrafter07/eztwitch -g
+```
 
 This will install our package as a cli. If it's installed, you can test it by typing ```eztwitch``` to your console. 
 
